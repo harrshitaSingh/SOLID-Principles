@@ -15,8 +15,8 @@ Place real orders, see order history (saved in your browser), download receipts 
 
 ```bash
 npm install
-npm run dev    # UI
-npm start      # CLI
+npm run dev   
+npm start      
 ```
 
 ## Structure
