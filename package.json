@@ -1,0 +1,17 @@
+{
+  "name": "solidshop",
+  "version": "1.0.0",
+  "description": "SolidShop — learn all five SOLID principles through a tiny TypeScript order shop demo",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.5.0",
+    "vite": "^5.4.0"
+  }
+}
